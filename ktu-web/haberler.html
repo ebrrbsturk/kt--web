@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haberler | Karadeniz Teknik Üniversitesi</title>
+  <meta name="description" content="Karadeniz Teknik Üniversitesi'nden son haberler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <!-- ORTAK HEADER: Tüm sayfalarda birebir aynı (sadece aria-current yeri farklı) -->
+  <header class="site-header">
+    <div class="kapsayici header-ic">
+      <a href="index.html" class="logo-baglanti" aria-label="KTÜ ana sayfa">
+        <img src="img/logo-pozitif.png" alt="Karadeniz Teknik Üniversitesi logosu" width="322" height="116">
+      </a>
+      <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu">
+        <span class="menu-dugme-metin">Menü</span>
+        <span class="cizgiler" aria-hidden="true"></span>
+      </button>
+      <nav id="ana-menu" class="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="tarihce.html">Tarihçe</a></li>
+          <li><a href="haberler.html" aria-current="page">Haberler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <!-- SAYFA BAŞLIĞI -->
+    <section class="sayfa-baslik" aria-labelledby="sayfa-baslik">
+      <div class="kapsayici">
+        <h1 id="sayfa-baslik">Haberler</h1>
+        <p>Üniversitemizden son gelişmeler.</p>
+      </div>
+    </section>
+
+    <!-- SON HABER: öne çıkan büyük kart (ilk ekranda göründüğü için lazy yok) -->
+    <section class="bolum" aria-labelledby="son-haber-baslik">
+      <div class="kapsayici">
+        <h2 id="son-haber-baslik" class="bolum-baslik">Son haber</h2>
+        <article class="kart haber-ana">
+          <img class="kart-gorsel" src="img/haber-1.jpg" alt="" width="960" height="540">
+          <div class="haber-ana-metin">
+            <time datetime="2026-11-24">24 Kasım 2026</time>
+            <h3>Erasmus+ BIP programı KTÜ'de gerçekleştirildi</h3>
+            <p>15 ülkeden 32 üniversite ve 172 öğrenci, KTÜ'nün en büyük uluslararası Erasmus+ etkinliğinde bir araya geldi.</p>
+            <p class="kaynak">Kaynak: ktu.edu.tr</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- DİĞER HABERLER: oklarla veya kaydırarak gezilen yatay şerit -->
+    <section class="bolum" aria-labelledby="diger-haberler-baslik">
+      <div class="kapsayici">
+        <div class="bolum-ust">
+          <h2 id="diger-haberler-baslik" class="bolum-baslik">Diğer haberler</h2>
+          <div class="serit-oklar">
+            <button type="button" class="serit-ok" data-yon="-1" aria-label="Önceki haberler">&larr;</button>
+            <button type="button" class="serit-ok" data-yon="1" aria-label="Sonraki haberler">&rarr;</button>
+          </div>
+        </div>
+
+        <!-- tabindex="0": şerit klavyenin ok tuşlarıyla da kaydırılabilsin -->
+        <div class="haber-serit" role="region" aria-labelledby="diger-haberler-baslik" tabindex="0">
+          <article class="kart">
+            <img class="kart-gorsel" src="img/haber-2.jpg" alt="" width="960" height="540" loading="lazy">
+            <time datetime="2026-11-13">13 Kasım 2026</time>
+            <h3>Mimarlık öğrencileri tasarım atölyelerinde bir araya geldi</h3>
+            <p>Üç üniversiteden 120 öğrenci ve 22 atölye yürütücüsü etkinlikte buluştu.</p>
+            <p class="kaynak">Kaynak: ktu.edu.tr</p>
+          </article>
+
+          <article class="kart">
+            <img class="kart-gorsel" src="img/haber-3.jpg" alt="" width="960" height="540" loading="lazy">
+            <time datetime="2026-11-11">11 Kasım 2026</time>
+            <h3>Erasmus+ personel haftası düzenlendi</h3>
+            <p>15 ülkedeki 27 üniversiteden 45 temsilci, personel haftasına katıldı.</p>
+            <p class="kaynak">Kaynak: ktu.edu.tr</p>
+          </article>
+
+          <article class="kart">
+            <img class="kart-gorsel" src="img/haber-4.jpg" alt="" width="960" height="540" loading="lazy">
+            <time datetime="2026-10-05">5 Ekim 2026</time>
+            <h3>TEKNOFEST'te KTÜ'ye şampiyonluk, ikincilik ve üçüncülük</h3>
+            <p>Üniversitemiz, TEKNOFEST Güneydoğu'da yarışmalarda elde ettiği derecelerle öne çıktı.</p>
+            <p class="kaynak">Kaynak: Sabah</p>
+          </article>
+
+          <article class="kart">
+            <img class="kart-gorsel" src="img/haber-5.jpg" alt="" width="960" height="540" loading="lazy">
+            <time datetime="2026-09">Eylül 2026</time>
+            <h3>URAP sıralamasında iki alanda Türkiye 4'üncüsü</h3>
+            <p>Üniversitemiz, araştırma üniversiteleri sıralamasında yükselişini sürdürdü.</p>
+            <p class="kaynak">Kaynak: KTÜ Haber, Sayı 105</p>
+          </article>
+
+          <article class="kart">
+            <img class="kart-gorsel" src="img/haber-6.jpg" alt="" width="960" height="540" loading="lazy">
+            <time datetime="2026-09">Eylül 2026</time>
+            <h3>64. akademik yıl açılış töreni yapıldı</h3>
+            <p>Rektör Prof. Dr. Hamdullah Çuvalcı, Kanuni Kampüsü'ndeki Atatürk Gençlik Anıtı'na çelenk sundu.</p>
+            <p class="kaynak">Kaynak: KTÜ Haber, Sayı 105</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ORTAK FOOTER: Tüm sayfalarda birebir aynı -->
+  <footer class="site-footer">
+    <div class="kapsayici footer-ic">
+      <div>
+        <img src="img/logo-negatif.png" alt="Karadeniz Teknik Üniversitesi" width="322" height="116" class="footer-logo">
+      </div>
+      <!-- Başlık <address> dışında: <address> içine başlık etiketi konamaz -->
+      <div>
+        <h2>İletişim</h2>
+        <address>
+          <p>Karadeniz Teknik Üniversitesi, Kanuni Kampüsü<br>61080 Ortahisar / Trabzon</p>
+          <p>Santral<br>
+            <a href="tel:+904623773000">+90 462 377 30 00</a></p>
+          <p>Kurumsal İletişim Koordinatörlüğü<br>
+            <a href="tel:+904623773134">+90 462 377 31 34</a><br>
+            <a href="mailto:kik@ktu.edu.tr">kik@ktu.edu.tr</a></p>
+        </address>
+      </div>
+      <nav aria-label="Alt menü">
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="tarihce.html">Tarihçe</a></li>
+          <li><a href="haberler.html">Haberler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="telif kapsayici">Bu site, Web Tasarımı dersi kapsamında hazırlanmış öğrenci projesidir.</p>
+  </footer>
+</body>
+</html>

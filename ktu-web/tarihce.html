@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarihçe | Karadeniz Teknik Üniversitesi</title>
+  <meta name="description" content="Karadeniz Teknik Üniversitesi'nin kuruluşundan bugüne tarihçesi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <!-- ORTAK HEADER: index.html ile birebir aynı (sadece aria-current yeri farklı) -->
+  <header class="site-header">
+    <div class="kapsayici header-ic">
+      <a href="index.html" class="logo-baglanti" aria-label="KTÜ ana sayfa">
+        <img src="img/logo-pozitif.png" alt="Karadeniz Teknik Üniversitesi logosu" width="322" height="116">
+      </a>
+      <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu">
+        <span class="menu-dugme-metin">Menü</span>
+        <span class="cizgiler" aria-hidden="true"></span>
+      </button>
+      <nav id="ana-menu" class="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="tarihce.html" aria-current="page">Tarihçe</a></li>
+          <li><a href="haberler.html">Haberler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <!-- SAYFA BAŞLIĞI -->
+    <section class="sayfa-baslik" aria-labelledby="sayfa-baslik">
+      <div class="kapsayici">
+        <h1 id="sayfa-baslik">Tarihçe</h1>
+        <p>Karadeniz'in bilim merkezinin kuruluşundan bugüne.</p>
+      </div>
+    </section>
+
+    <!-- GİRİŞ VE ZAMAN ÇİZELGESİ -->
+    <section class="bolum" aria-labelledby="giris-baslik">
+      <div class="kapsayici">
+        <h2 id="giris-baslik" class="bolum-baslik">Bir bölgenin üniversitesi</h2>
+        <p class="giris">
+          Karadeniz Teknik Üniversitesi, 1955 tarihli 6594 sayılı kanunla kuruldu.
+          İstanbul ve Ankara dışında kurulan ilk üniversite olma özelliğini taşır.
+        </p>
+
+        <!-- Her <li> bir dönem: yıl rozeti + görselli kart -->
+        <ol class="zaman">
+          <li>
+            <time class="zaman-yil" datetime="1955">1955</time>
+            <div class="zaman-kart">
+              <img class="zaman-gorsel" src="img/tarihce-1.jpg" alt="KTÜ'nün kuruluş kanununun yayımlandığı 1955 tarihli Resmî Gazete sayfası" width="960" height="540" loading="lazy">
+              <div class="zaman-metin">
+                <h3>Kuruluş</h3>
+                <p>6594 sayılı kanunun kabul edilmesiyle Karadeniz Teknik Üniversitesi kuruldu.</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <time class="zaman-yil" datetime="1963-09-19">19 Eylül 1963</time>
+            <div class="zaman-kart">
+              <img class="zaman-gorsel" src="img/tarihce-2.jpg" alt="1960'larda KTÜ'nün ilk fakülte binalarından biri" width="960" height="540" loading="lazy">
+              <div class="zaman-metin">
+                <h3>İlk fakülteler</h3>
+                <p>336 sayılı kanunla rektörlük ve fakülte kadroları verildi. Temel Bilimler, İnşaat-Mimarlık, Makine-Elektrik ve Orman fakülteleri kuruldu.</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <time class="zaman-yil" datetime="1963-12-02">2 Aralık 1963</time>
+            <div class="zaman-kart">
+              <img class="zaman-gorsel" src="img/tarihce-3.jpg" alt="1963 yılında derse başlayan KTÜ'nün ilk öğrencileri" width="960" height="540" loading="lazy">
+              <div class="zaman-metin">
+                <h3>Eğitim-öğretim başladı</h3>
+                <p>Üniversite, bu tarihte ilk öğrencilerini derslere aldı.</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <time class="zaman-yil" datetime="1982">1982</time>
+            <div class="zaman-kart">
+              <img class="zaman-gorsel" src="img/tarihce-4.jpg" alt="1980'lerde Kanuni Kampüsü'nün genel görünümü" width="960" height="540" loading="lazy">
+              <div class="zaman-metin">
+                <h3>Karadeniz Üniversitesi</h3>
+                <p>Teşkilat Kanunu ile üniversitenin adı Karadeniz Üniversitesi olarak değiştirildi.</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <time class="zaman-yil" datetime="1987">1987</time>
+            <div class="zaman-kart">
+              <img class="zaman-gorsel" src="img/tarihce-5.jpg" alt="Karadeniz Teknik Üniversitesi yazılı kampüs giriş kapısı" width="960" height="540" loading="lazy">
+              <div class="zaman-metin">
+                <h3>Adını geri aldı</h3>
+                <p>Yapılan başvuru üzerine üniversitenin adı yeniden Karadeniz Teknik Üniversitesi oldu.</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <time class="zaman-yil" datetime="2026">2026</time>
+            <div class="zaman-kart">
+              <img class="zaman-gorsel" src="img/tarihce-6.jpg" alt="Kanuni Kampüsü'nde 2026-2027 akademik yılı açılış töreni" width="960" height="540" loading="lazy">
+              <div class="zaman-metin">
+                <h3>64. akademik yıl</h3>
+                <p>2026-2027 akademik yılı, Kanuni Kampüsü'nde düzenlenen törenle açıldı.</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <p class="kaynak-not">Kaynak: KTÜ tanıtım sunumu, KTÜ İdare Performans Programı ve KTÜ Haber gazetesi.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ORTAK FOOTER: Tüm sayfalarda birebir aynı -->
+  <footer class="site-footer">
+    <div class="kapsayici footer-ic">
+      <div>
+        <img src="img/logo-negatif.png" alt="Karadeniz Teknik Üniversitesi" width="322" height="116" class="footer-logo">
+      </div>
+      <!-- Başlık <address> dışında: <address> içine başlık etiketi konamaz -->
+      <div>
+        <h2>İletişim</h2>
+        <address>
+          <p>Karadeniz Teknik Üniversitesi, Kanuni Kampüsü<br>61080 Ortahisar / Trabzon</p>
+          <p>Santral<br>
+            <a href="tel:+904623773000">+90 462 377 30 00</a></p>
+          <p>Kurumsal İletişim Koordinatörlüğü<br>
+            <a href="tel:+904623773134">+90 462 377 31 34</a><br>
+            <a href="mailto:kik@ktu.edu.tr">kik@ktu.edu.tr</a></p>
+        </address>
+      </div>
+      <nav aria-label="Alt menü">
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="tarihce.html">Tarihçe</a></li>
+          <li><a href="haberler.html">Haberler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="telif kapsayici">Bu site, Web Tasarımı dersi kapsamında hazırlanmış öğrenci projesidir.</p>
+  </footer>
+</body>
+</html>

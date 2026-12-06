@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karadeniz Teknik Üniversitesi</title>
+  <meta name="description" content="Karadeniz Teknik Üniversitesi web sitesi yeniden tasarım projesi (Web Tasarımı dersi).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <!-- ORTAK HEADER: Tüm sayfalarda birebir aynı (sadece aria-current yeri farklı) -->
+  <header class="site-header">
+    <div class="kapsayici header-ic">
+      <a href="index.html" class="logo-baglanti" aria-label="KTÜ ana sayfa">
+        <img src="img/logo-pozitif.png" alt="Karadeniz Teknik Üniversitesi logosu" width="322" height="116">
+      </a>
+      <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu">
+        <span class="menu-dugme-metin">Menü</span>
+        <span class="cizgiler" aria-hidden="true"></span>
+      </button>
+      <nav id="ana-menu" class="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html" aria-current="page">Anasayfa</a></li>
+          <li><a href="tarihce.html">Tarihçe</a></li>
+          <li><a href="haberler.html">Haberler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <!-- HERO: sessiz, döngüde arka plan videosu -->
+    <section class="hero" aria-labelledby="hero-baslik">
+      <video class="hero-video" autoplay muted loop playsinline poster="img/hero-poster.jpg">
+        <source src="video/hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero-katman"></div>
+      <div class="kapsayici hero-icerik">
+        <h1 id="hero-baslik">Karadeniz'in üniversitesi, 1955'ten beri</h1>
+        <p>Eğitim, araştırma ve kampüs hayatına buradan ulaşın.</p>
+        <div class="hero-butonlar">
+          <a class="buton buton-acik" href="#fakulteler">Fakülteleri keşfet</a>
+          <a class="buton buton-cerceve" href="#ogrenciler">Öğrenciler için</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇMELİ BÖLÜM 1: ÖĞRENCİLER İÇİN (hızlı erişim) -->
+    <section id="ogrenciler" class="bolum" aria-labelledby="ogrenci-baslik">
+      <div class="kapsayici">
+        <h2 id="ogrenci-baslik" class="bolum-baslik">Öğrenciler için</h2>
+        <ul class="hizli-liste">
+          <li>
+            <a href="#fakulteler">
+              <strong>Fakülteler</strong>
+              <span>Bölümlerinizi keşfedin</span>
+            </a>
+          </li>
+          <li>
+            <a href="haberler.html">
+              <strong>Öğrenci haberleri</strong>
+              <span>Etkinlik, kulüp ve değişim programları</span>
+            </a>
+          </li>
+          <li>
+            <a href="tarihce.html">
+              <strong>Kampüs ve tarihçe</strong>
+              <span>KTÜ'nün hikâyesi</span>
+            </a>
+          </li>
+          <li>
+            <a href="iletisim.html">
+              <strong>Bize ulaşın</strong>
+              <span>Adres, telefon ve mesaj formu</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SEÇMELİ BÖLÜM 2: SAYILARLA KTÜ -->
+    <section class="bolum sayilar" aria-labelledby="sayilar-baslik">
+      <div class="kapsayici">
+        <h2 id="sayilar-baslik" class="bolum-baslik">Sayılarla KTÜ</h2>
+        <dl class="sayi-liste">
+          <div>
+            <dt>Kuruluş yılı</dt>
+            <dd>1955</dd>
+          </div>
+          <div>
+            <dt>Mezun</dt>
+            <dd>267.294</dd>
+          </div>
+          <div>
+            <dt>Akademik personel</dt>
+            <dd>2.153</dd>
+          </div>
+          <div>
+            <dt>Öğrenci</dt>
+            <dd>31.873</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SEÇMELİ BÖLÜM 3: HABERLER -->
+    <section class="bolum" aria-labelledby="haber-baslik">
+      <div class="kapsayici">
+        <div class="bolum-ust">
+          <h2 id="haber-baslik" class="bolum-baslik">Haberler</h2>
+          <a class="tum-link" href="haberler.html">Tüm haberler</a>
+        </div>
+        <div class="kart-grid haber-grid">
+          <article class="kart">
+            <img class="kart-gorsel" src="img/haber-6.jpg" alt="" width="960" height="540" loading="lazy">
+            <time datetime="2026-09">Eylül 2026</time>
+            <h3>64. akademik yıl açılış töreni yapıldı</h3>
+            <p>2026-2027 akademik yılı, Kanuni Kampüsü'nde düzenlenen törenle başladı.</p>
+            <p class="kaynak">Kaynak: KTÜ Haber, Sayı 105</p>
+          </article>
+          <article class="kart">
+            <img class="kart-gorsel" src="img/haber-4.jpg" alt="" width="960" height="540" loading="lazy">
+            <time datetime="2026-10-05">5 Ekim 2026</time>
+            <h3>TEKNOFEST'te KTÜ'ye şampiyonluk, ikincilik ve üçüncülük</h3>
+            <p>Üniversitemiz, TEKNOFEST Güneydoğu'da yarışmalarda elde ettiği derecelerle öne çıktı.</p>
+            <p class="kaynak">Kaynak: Sabah</p>
+          </article>
+          <article class="kart">
+            <img class="kart-gorsel" src="img/haber-5.jpg" alt="" width="960" height="540" loading="lazy">
+            <time datetime="2026-09">Eylül 2026</time>
+            <h3>URAP sıralamasında iki alanda Türkiye 4'üncüsü</h3>
+            <p>Üniversitemiz, araştırma üniversiteleri sıralamasında yükselişini sürdürdü.</p>
+            <p class="kaynak">Kaynak: KTÜ Haber, Sayı 105</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇMELİ BÖLÜM 4: KAMPÜSTE YAŞAM (öğrenci toplulukları) -->
+    <section class="bolum" aria-labelledby="topluluk-baslik">
+      <div class="kapsayici">
+        <h2 id="topluluk-baslik" class="bolum-baslik">Kampüste yaşam</h2>
+        <p class="giris">KTÜ'de 100'ü aşkın öğrenci kulübü ve takımı var. Teknolojiden sanata, ilginizi çeken bir topluluk mutlaka bulunur.</p>
+        <ul class="topluluk-grid">
+          <li class="topluluk">
+            <span class="topluluk-etiket">Teknoloji</span>
+            <h3>HSD KTÜ</h3>
+            <p>Huawei Student Developers topluluğu; yazılım ve teknoloji alanında eğitimler ve etkinlikler düzenler.</p>
+          </li>
+          <li class="topluluk">
+            <span class="topluluk-etiket">Yarışma takımı</span>
+            <h3>Fırtına Creatiny</h3>
+            <p>TEKNOFEST Hyperloop Geliştirme Yarışması'nda üst üste üç kez Türkiye şampiyonu olan öğrenci takımı.</p>
+          </li>
+          <li class="topluluk">
+            <span class="topluluk-etiket">Sanat</span>
+            <h3>Fotoğraf Kulübü (KTÜFOT)</h3>
+            <p>Haftalık tema çekimleri, Trabzon'da foto safariler ve şehir dışı geziler düzenler.</p>
+          </li>
+          <li class="topluluk">
+            <span class="topluluk-etiket">Sosyal sorumluluk</span>
+            <h3>LÖSEV Kulübü</h3>
+            <p>Farkındalık kampanyalarıyla LÖSEV yararına sosyal sorumluluk çalışmaları yürütür.</p>
+          </li>
+          <li class="topluluk">
+            <span class="topluluk-etiket">Bölüm kulübü</span>
+            <h3>İnşaat Mühendisliği Kulübü</h3>
+            <p>Yayla ve Doğu Anadolu gezileriyle bölüm öğrencilerini bir araya getirir.</p>
+          </li>
+          <li class="topluluk">
+            <span class="topluluk-etiket">Bölüm kulübü</span>
+            <h3>Metalurji ve Malzeme Kulübü</h3>
+            <p>Satranç ve masa tenisi turnuvaları gibi bölüm içi etkinlikler düzenler.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SEÇMELİ BÖLÜM 5: FAKÜLTELER -->
+    <section id="fakulteler" class="bolum" aria-labelledby="fakulte-baslik">
+      <div class="kapsayici">
+        <h2 id="fakulte-baslik" class="bolum-baslik">Fakülteler</h2>
+        <ul class="fakulte-grid">
+          <li>Mühendislik Fakültesi</li>
+          <li>Fen Fakültesi</li>
+          <li>Mimarlık Fakültesi</li>
+          <li>Orman Fakültesi</li>
+          <li>Tıp Fakültesi</li>
+          <li>Eczacılık Fakültesi</li>
+          <li>Sürmene Deniz Bilimleri Fakültesi</li>
+          <li>Edebiyat Fakültesi</li>
+          <li>İktisadi ve İdari Bilimler Fakültesi</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ORTAK FOOTER: Tüm sayfalarda birebir aynı -->
+  <footer class="site-footer">
+    <div class="kapsayici footer-ic">
+      <div>
+        <img src="img/logo-negatif.png" alt="Karadeniz Teknik Üniversitesi" width="322" height="116" class="footer-logo">
+      </div>
+      <!-- Başlık <address> dışında: <address> içine başlık etiketi konamaz -->
+      <div>
+        <h2>İletişim</h2>
+        <address>
+          <p>Karadeniz Teknik Üniversitesi, Kanuni Kampüsü<br>61080 Ortahisar / Trabzon</p>
+          <p>Santral<br>
+            <a href="tel:+904623773000">+90 462 377 30 00</a></p>
+          <p>Kurumsal İletişim Koordinatörlüğü<br>
+            <a href="tel:+904623773134">+90 462 377 31 34</a><br>
+            <a href="mailto:kik@ktu.edu.tr">kik@ktu.edu.tr</a></p>
+        </address>
+      </div>
+      <nav aria-label="Alt menü">
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="tarihce.html">Tarihçe</a></li>
+          <li><a href="haberler.html">Haberler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="telif kapsayici">Bu site, Web Tasarımı dersi kapsamında hazırlanmış öğrenci projesidir.</p>
+  </footer>
+</body>
+</html>
